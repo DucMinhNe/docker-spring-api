@@ -1,0 +1,25 @@
+# Build output
+target/
+**/target/
+
+# IDE / editor
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# VCS
+.git/
+.gitignore
+
+# Docs & meta (not needed in the build context)
+README.md
+docker-hub-overview.md
+LICENSE
+*.log
